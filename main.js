@@ -4,6 +4,8 @@ import { runBridge } from './lib/bridge.js';
 import { runProxy } from './lib/proxy.js';
 import { runComposite } from './lib/composite.js';
 import { runFlyweight } from './lib/flyweight.js';
+import { runStrategy } from './lib/strategy.js';
+
 
 export function renderTask(id, title, description) {
     const results = document.getElementById('results');
@@ -42,3 +44,4 @@ runBridge(renderTask, logTo);
 runProxy(renderTask, logTo);
 runComposite(renderTask, logTo);
 runFlyweight(renderTask, logTo);
+runStrategy(renderTask, logTo);

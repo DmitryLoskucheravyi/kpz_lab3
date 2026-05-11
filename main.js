@@ -33,6 +33,9 @@ export function logTo(taskId, message, colorClass = '') {
     consoleElem.appendChild(span);
 }
 
+// =====================
+// LAB 3 PATTERNS
+// =====================
 runAdapter(renderTask, logTo);
 runDecorator(renderTask, logTo);
 runBridge(renderTask, logTo);
